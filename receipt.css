@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f4fa;
+    color: #26364d;
+    padding: 25px;
+}
+
+.receipt-container {
+    background: white;
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+}
+
+.receipt-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.receipt-header h1 {
+    background: #123c78;
+    color: white;
+    width: 65px;
+    height: 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 15px;
+    border-radius: 12px;
+}
+
+.receipt-header h2 {
+    color: #123c78;
+    margin-bottom: 8px;
+}
+
+.receipt-header p {
+    color: #68778c;
+}
+
+.paid-status {
+    background: #e6f7ed;
+    color: #168348;
+    text-align: center;
+    padding: 13px;
+    border-radius: 6px;
+    font-weight: bold;
+    margin: 25px 0;
+}
+
+.receipt-title {
+    color: #123c78;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.receipt-details,
+.balance-section {
+    border-top: 1px solid #e0e6ef;
+    padding-top: 15px;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 13px 0;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.detail-row span {
+    color: #68778c;
+}
+
+.detail-row strong {
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.amount-section {
+    background: #f0f4fa;
+    padding: 25px;
+    text-align: center;
+    margin: 25px 0;
+    border-radius: 8px;
+}
+
+.amount-section p {
+    color: #68778c;
+    margin-bottom: 12px;
+}
+
+.amount-section h1 {
+    color: #123c78;
+}
+
+.receipt-footer {
+    text-align: center;
+    margin-top: 30px;
+    line-height: 1.8;
+    color: #68778c;
+}
+
+.receipt-actions {
+    text-align: center;
+    margin: 25px auto;
+}
+
+.receipt-actions button {
+    background: #123c78;
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+.receipt-actions a {
+    display: inline-block;
+    color: #2058a0;
+    text-decoration: none;
+    margin: 10px;
+}
+
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .receipt-container {
+        box-shadow: none;
+        margin: 0 auto;
+    }
+
+    .receipt-actions {
+        display: none;
+    }
+}
+
+@media (max-width: 500px) {
+    .receipt-container {
+        padding: 20px;
+    }
+
+    .detail-row {
+        font-size: 13px;
+    }
+} 

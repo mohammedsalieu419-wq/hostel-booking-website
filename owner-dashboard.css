@@ -1,0 +1,193 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f4fa;
+    color: #26364d;
+}
+
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background: #123c78;
+    color: white;
+    position: fixed;
+    padding: 25px 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar h2 {
+    margin-bottom: 8px;
+}
+
+.sidebar p {
+    color: #c8d8ef;
+    margin-bottom: 35px;
+}
+
+.sidebar nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 14px 12px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+}
+
+.sidebar nav a:hover {
+    background: #2058a0;
+}
+
+.logout {
+    margin-top: auto;
+    color: white;
+    text-decoration: none;
+    padding: 14px 12px;
+}
+
+.main-content {
+    margin-left: 250px;
+    padding: 35px;
+}
+
+header {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #123c78;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #68778c;
+}
+
+section {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+section h2 {
+    color: #123c78;
+    margin-bottom: 20px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.stat-card {
+    background: #f0f4fa;
+    padding: 22px;
+    border-radius: 9px;
+    border-left: 4px solid #2058a0;
+}
+
+.stat-card h3 {
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.stat-card p {
+    font-size: 25px;
+    font-weight: bold;
+    color: #123c78;
+}
+
+section button {
+    background: #123c78;
+    color: white;
+    padding: 13px 22px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+section button:hover {
+    background: #2058a0;
+}
+
+@media (max-width: 900px) {
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    .sidebar nav {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 15px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+}
+#ownerHostelForm {
+    max-width: 700px;
+    margin-top: 20px;
+}
+
+#ownerHostelForm label {
+    display: block;
+    font-weight: bold;
+    margin: 20px 0 8px;
+    color: #26364d;
+}
+
+#ownerHostelForm input,
+#ownerHostelForm textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+    background: white;
+}
+
+#ownerHostelForm textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#ownerHostelForm input:focus,
+#ownerHostelForm textarea:focus {
+    outline: 2px solid #2058a0;
+}
+
+#ownerHostelForm button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px;
+}
+
+#ownerHostelForm p {
+    margin-top: 15px;
+    color: #68778c;
+    font-size: 14px;
+}

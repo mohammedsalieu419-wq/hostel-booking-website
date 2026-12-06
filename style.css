@@ -1,0 +1,216 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #222;
+}
+
+header {
+    background-color: #123b70;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+nav {
+    background-color: white;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: #123b70;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #dceaff;
+}
+
+.hero h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.search-box {
+    padding: 12px;
+    width: 280px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 12px 22px;
+    background-color: #123b70;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hostels {
+    padding: 50px 25px;
+    text-align: center;
+}
+
+.hostels h2 {
+    color: #123b70;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.section-intro {
+    margin-bottom: 30px;
+}
+
+.hostel-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.hostel-card {
+    background-color: white;
+    width: 300px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.hostel-image {
+    height: 180px;
+    background-color: #c9dcf5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #123b70;
+    font-weight: bold;
+}
+
+.hostel-info {
+    padding: 20px;
+}
+
+.hostel-info h3 {
+    color: #123b70;
+    margin-bottom: 12px;
+}
+
+.hostel-info p {
+    margin-bottom: 10px;
+}
+
+.hostel-info h4 {
+    margin: 15px 0;
+    color: #16804a;
+}
+/* Improved Add Hostel Form */
+
+#add-hostel {
+    width: 100%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 40px;
+    background: #fff;
+    border-radius: 14px;
+    box-sizing: border-box;
+}
+
+#add-hostel h2 {
+    color: #12345a;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+#add-hostel p {
+    color: #64748b;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+#OwnerHostelForm {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    width: 100%;
+    max-width: 750px;
+    margin: 30px auto;
+}
+
+#OwnerHostelForm label {
+    display: block;
+    font-weight: 600;
+    color: #26364a;
+    margin-bottom: 10px;
+}
+
+#OwnerHostelForm input,
+#OwnerHostelForm textarea {
+    width: 100%;
+    min-height: 48px;
+    padding: 13px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+#OwnerHostelForm textarea {
+    min-height: 150px;
+}
+
+#OwnerHostelForm input:focus,
+#OwnerHostelForm textarea:focus {
+    outline: none;
+    border-color: #1559a6;
+    box-shadow: 0 0 0 3px rgba(21, 89, 166, 0.1);
+}
+
+#OwnerHostelForm button {
+    grid-column: 1 / -1;
+    min-height: 52px;
+    background: #1559a6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#OwnerHostelForm button:hover {
+    background: #10477f;
+}
+
+@media (max-width: 700px) {
+    #add-hostel {
+        padding: 20px;
+    }
+
+    #OwnerHostelForm {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+}

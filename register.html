@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account | Winneba Hostel Finder</title>
+    <link rel="stylesheet" href="register.css">
+</head>
+
+<body>
+
+    <div class="register-container">
+
+        <div class="register-header">
+            <h1>WHF</h1>
+            <h2>Create Your Account</h2>
+            <p>Join Winneba Hostel Finder</p>
+        </div>
+
+        <form id="registerForm">
+ 
+            <label>Full Name</label>
+            <input type="text" id="fullname" placeholder="Enter your full name" required>
+
+            <label>Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" id="phone" placeholder="Enter your phone number" required>
+
+            <label>Create Password</label>
+            <input type="password" id="password" placeholder="Create a password" required>
+
+            <label>Account Type</label>
+            <select id="accountType" required>
+                <option value="">Choose account type</option>
+                <option value="student">Student</option>
+                <option value="owner">Hostel Owner</option>
+            </select>
+
+            <button type="submit" id="registerButton">Create Account</button>
+        </form>
+
+        <div class="login-link">
+            Already have an account?
+            <a href="login.html">Sign In</a>
+        </div>
+
+    </div>
+<script type="module" src="register.js"></script>
+</body>
+</html>

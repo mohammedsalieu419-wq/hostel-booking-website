@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In | Winneba Hostel Finder</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <div class="login-header">
+            <h1>WHF</h1>
+            <h2>Welcome Back!</h2>
+            <p>Sign in to Winneba Hostel Finder</p>
+        </div>
+
+        <form id="loginForm">
+            <label>Email Address</label>
+ <input
+    type="email"
+    id="loginEmail"
+    name="email"
+    placeholder="Enter your email"
+    required
+>
+            <label>Password</label>
+<input
+    type="password"
+    id="loginPassword"
+    name="password"
+    placeholder="Enter your password"
+    required
+>
+            <button type="submit">Sign In</button>
+
+            <p class="forgot-password">
+                <a href="#">Forgot Password?</a>
+            </p>
+        </form>
+
+        <div class="register-link">
+            Don't have an account?
+            <a href="register.html">Create Account</a>
+        </div>
+
+    </div>
+<script type="module" src="login.js"></script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Winneba Hostel Finder</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+    <h2>WHF ADMIN</h2>
+    <p>Management Panel</p>
+
+    <nav>
+        <a href="#overview">Overview</a>
+        <a href="#hostels">Manage Hostels</a>
+        <a href="#bookings">Manage Bookings</a>
+        <a href="#students">Manage Students</a>
+        <a href="#owners">Hostel Owners</a>
+        <a href="#payments">Payments & Earnings</a>
+        <a href="#reviews">Reviews & Complaints</a>
+        <a href="#settings">Website Settings</a>
+    </nav>
+</div>
+
+<div class="main-content">
+
+    <header>
+        <div>
+            <h1>Admin Dashboard</h1>
+            <p>Welcome to Winneba Hostel Finder</p>
+        </div>
+        <div class="admin-profile">Administrator</div>
+    </header>
+
+    <section id="overview">
+        <h2>Overview</h2>
+
+        <div class="stats">
+            <div class="card">
+                <h3>Total Hostels</h3>
+                <p>0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Bookings</h3>
+                <p>0</p>
+            </div>
+
+            <div class="card">
+                <h3>Registered Users</h3>
+                <p>0</p>
+            </div>
+
+            <div class="card">
+                <h3>Pending Requests</h3>
+                <p>0</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="hostels">
+        <h2>Hostel Management</h2>
+        <p>Add, edit and remove hostel listings.</p>
+        <button onclick="document.getElementById('hostelForm').style.display='block'">
+    Add New Hostel
+</button>
+
+<div id="hostelForm" style="display:none; background:white; padding:20px; margin-top:20px; border-radius:10px;">
+
+    <h3>Add Hostel Details</h3>
+
+    <label>Hostel Name</label>
+    <input type="text" placeholder="Enter hostel name">
+
+    <br><br>
+
+    <label>Location</label>
+    <input type="text" placeholder="Enter hostel location">
+
+    <br><br>
+
+    <label>Price per year (GH₵)</label>
+    <input type="number" placeholder="Enter price">
+
+    <br><br>
+
+    <label>Hostel Description</label>
+    <textarea placeholder="Describe the hostel"></textarea>
+
+    <br><br>
+
+    <label>Hostel Photograph</label>
+    <input type="file" accept="image/*" multiple>
+    <br><br>
+
+<label>Hostel Videos / Video Tours</label>
+<input type="file" accept="video/*" multiple>
+
+    <br><br>
+
+    <button type="button">Save Hostel</button>
+
+</div>
+    </section>
+
+    <section id="bookings">
+        <h2>Booking Management</h2>
+        <p>View and manage student bookings.</p>
+    </section>
+
+    <section id="students">
+        <h2>Student Management</h2>
+        <p>Manage registered students.</p>
+    </section>
+
+    <section id="owners">
+        <h2>Hostel Owners</h2>
+        <p>Manage hostel owner accounts.</p>
+    </section>
+
+    <section id="payments">
+        <h2>Payments & Earnings</h2>
+        <p>Monitor payments and business earnings.</p>
+    </section>
+
+    <section id="reviews">
+        <h2>Reviews & Complaints</h2>
+        <p>Manage feedback and complaints.</p>
+    </section>
+
+    <section id="settings">
+        <h2>Website Settings</h2>
+        <p>Manage your website information.</p>
+    </section>
+
+</div>
+
+</body>
+</html>

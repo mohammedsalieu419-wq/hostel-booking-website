@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hostel Owner Dashboard | WHF</title>
+    <link rel="stylesheet" href="owner-dashboard.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+        <h2>WHF OWNER</h2>
+        <p>Hostel Management</p>
+
+        <nav>
+            <a href="#overview">Overview</a>
+            <a href="#my-hostels">My Hostels</a>
+            <a href="#add-hostel">Add New Hostel</a>
+            <a href="#bookings">Booking Requests</a>
+            <a href="#payments">Payments</a>
+            <a href="#profile">My Profile</a>
+        </nav>
+
+        <a href="login.html" class="logout">Sign Out</a>
+    </aside>
+
+    <main class="main-content">
+
+        <header>
+            <div>
+                <h1>Hostel Owner Dashboard</h1>
+                <p>Manage your hostels and bookings</p>
+            </div>
+        </header>
+
+        <section id="overview">
+            <h2>Overview</h2>
+
+            <div class="stats">
+                <div class="stat-card">
+                    <h3>Total Hostels</h3>
+                    <p>0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Pending Approval</h3>
+                    <p>0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Total Bookings</h3>
+                    <p>0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Total Earnings</h3>
+                    <p>GH₵ 0.00</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="my-hostels">
+            <h2>My Hostels</h2>
+            <p>Your submitted hostels will appear here.</p>
+        </section>
+
+        <section id="add-hostel">
+            <h2>Add New Hostel</h2>
+            <p>Submit a hostel for administrator approval.</p>
+            <form id="OwnerHostelForm">
+
+    <label>Hostel Name</label>
+<input
+    type="text"
+    id="hostelName"
+    name="hostel_name"
+    placeholder="Enter hostel name"
+    required
+>
+
+   <label>Hostel Location</label>
+<input
+    type="text"
+    id="hostelLocation"
+    name="location"
+    placeholder="Enter hostel location in Winneba"
+    required
+>
+    <label>Price per Year (GH₵)</label>
+ <input
+    type="number"
+    id="annualPrice"
+    name="annual_price"
+    placeholder="Enter annual price"
+    min="1"
+    step="0.01"
+    required
+>
+    <label>Booking Deposit Amount (GH₵)</label>
+<input
+    type="number"
+    id="depositAmount"
+    name="deposit_amount"
+    placeholder="Enter required booking deposit"
+    min="1"
+    step="0.01"
+    required
+>
+
+    <label>Number of Rooms Available</label>
+ <input
+    type="number"
+    id="numberOfRooms"
+    name="number_of_rooms"
+    placeholder="Enter number of rooms"
+    min="1"
+    required
+>
+
+    <label>Hostel Description</label>
+<textarea
+    id="hostelDescription"
+    name="description"
+    placeholder="Describe the hostel and its facilities"
+    required
+></textarea>
+    <label>Hostel Photos</label>
+<input
+    type="file"
+    id="hostelPhotos"
+    name="hostel_photos"
+    accept="image/*"
+    multiple
+>
+    <label>Hostel Videos / Long Video Tours</label>
+ <input
+    type="file"
+    id="hostelVideos"
+    name="hostel_videos"
+    accept="video/*"
+    multiple
+>
+    <button type="submit">Submit Hostel for Approval</button>
+
+    <p>Your hostel will remain unpublished until the administrator approves it.</p>
+
+</form>
+        </section>
+
+        <section id="bookings">
+            <h2>Booking Requests</h2>
+            <p>Your student booking requests will appear here.</p>
+        </section>
+
+        <section id="payments">
+            <h2>Payments</h2>
+            <p>View your hostel booking payments and payouts here.</p>
+        </section>
+
+        <section id="profile">
+            <h2>My Profile</h2>
+            <p>Manage your hostel owner information here.</p>
+        </section>
+
+    </main>
+<script type="module" src="owner-dashboard.js"></script>
+</body>
+</html>
